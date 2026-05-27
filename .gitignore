@@ -1,0 +1,28 @@
+# Large data files
+*.csv
+*.xlsx
+*.sql
+*.pptx
+*.pdf
+
+# Python artifacts
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+*.py
+
+# Coursera metadata and instructions
+*.html
+*.txt
+!submission.txt
+assignment_overview*
+project_overview*
+helpful_tips*
+prerequisites*
+course_introduction*
+structure_of_a_presentation*
+best_practices*
+preparing_your_presentation*
+Save Your PowerPoint*
+*.md
+!README.md

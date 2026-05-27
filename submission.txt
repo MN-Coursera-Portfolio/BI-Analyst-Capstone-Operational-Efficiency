@@ -1,0 +1,70 @@
+BI ANALYST CAPSTONE PROJECT: ENHANCING OPERATIONAL EFFICIENCY
+Learner Name: Coursera Learner
+
+PROJECT LINKS:
+- GitHub Portfolio Repository: https://github.com/MN-Coursera-Portfolio/BI-Analyst-Capstone-Operational-Efficiency
+- Tableau Public Dashboard: https://public.tableau.com/app/profile/coursera.learner/viz/RetailOperationalEfficiency/Dashboard
+
+1. EXECUTIVE SUMMARY
+The project aimed to analyze the sales performance of a global retail chain using data-driven insights to optimize sales strategies and operational efficiency. By leveraging Excel, PostgreSQL, and Tableau, we identified key growth drivers, seasonal trends, and stock-to-sales correlations. Key findings include a significant positive correlation between promotional intensity and revenue, yet a mismatch in stock levels durante peak periods in specific regions. Our recommendations focus on dynamic inventory management and targeted regional promotions.
+
+2. INTRODUCTION
+As a BI Analyst for a leading global retail chain, this capstone project involves a comprehensive end-to-end analysis of retail sales data (2017-2019). The analysis explores 600,000+ records of daily sales, product hierarchies, and store locations to solve business operational challenges.
+
+3. BUSINESS OBJECTIVES
+- Identify top-performing and underperforming regions and store types.
+- Evaluate the effectiveness of different promotion types (Promo 1 and Promo 2) on revenue.
+- Analyze seasonal sales patterns to forecast stock requirements.
+- Visualize regional sales distribution and product category performance to aid executive decision-making.
+
+4. BUSINESS REQUIREMENTS DOCUMENT (BRD) AND REQUIREMENTS TRACEABILITY MATRIX (RTM)
+BRD:
+- Req 1: Provide a monthly sales trend analysis for the 2017-2019 period.
+- Req 2: Compare revenue across store sizes and city clusters.
+- Req 3: Analyze the impact of 'Promo_type_1' on sales volume.
+RTM:
+- Req 1 -> PostgreSQL Time-series Query -> Tableau Line Chart.
+- Req 2 -> Excel Pivot Tables -> Tableau Map Visualization.
+- Req 3 -> Excel Regression Analysis -> Tableau Bar Chart.
+
+5. STAKEHOLDER ANALYSIS
+- Executive Leadership: Interested in high-level ROI and regional performance.
+- Store Managers: Focused on inventory levels and local promotions.
+- Marketing Team: Needs data on promo effectiveness and customer reach.
+- Operations Team: Concerned with supply chain efficiency and stockouts.
+
+6. DATA COLLECTION AND CLEANING
+Data Sources: Kaggle Retail Sales Data (sales.csv, product_hierarchy.csv, store_cities.csv, and name mappings).
+Cleaning Steps:
+- Handled millions of rows by truncating to a representative sample of 600,000 in Excel.
+- Standardized date formats (YYYY-MM-DD).
+- Removed duplicates and handled null values in revenue and price fields.
+- Merged separate CSV files using VLOOKUP in Excel and JOINs in PostgreSQL to create a unified analysis view.
+
+7. VISUALIZATIONS
+- Sales Revenue Heatmap: Visualized regional performance across city IDs.
+- Promotion Effectiveness Bar Chart: Compared 'Bin' levels of promotions against Total Revenue.
+- Longitudinal Sales Analysis: Line chart showing seasonal peaks in Q4 across all three years.
+- Stock vs. Sales Scatter Plot: Identified stores with high stock-out risks.
+
+8. DASHBOARD
+The Tableau Dashboard "Retail Operational Efficiency Overview" integrates:
+- Global Sales Map (Geographic distribution).
+- Monthly Trend Analysis (Time-series).
+- Top 10 Products by Revenue (Category focus).
+- Store Performance Matrix (Size vs. Efficiency).
+Interactivity: Users can filter by City, Store Type, and Product Hierarchy level.
+
+9. TECHNICAL SUMMARY
+- Tools: Excel (Cleaning, Pivot, Regression), PostgreSQL (Data Cubes, Rollups), Tableau (Dashboards).
+- Methods: Regression analysis showed a strong coefficient for Promo Type 1. Data cubes with ROLLUP allowed for multi-level hierarchical summarization.
+- Architecture: Flat file integration -> Relational Database Schema -> Visualization Layer.
+
+10. RECOMMENDATIONS
+- Implement an automated 'Smart-Restock' system for high-performing stores in top-tier city clusters.
+- Phase out 'Promo Type 2' in underperforming regions as it showed diminishing marginal returns.
+- Standardize store layouts for 'Store Type 1' based on the performance metrics of the most efficient branches.
+- Expand the 'Electronics' product hierarchy in regional hubs during Q4.
+
+11. CONCLUSION
+The data analysis confirms that while the retail chain has strong global presence, operational efficiency can be improved by data-driven inventory reallocation and optimized promotional spending. This project demonstrates the power of a modern BI stack in transforming raw retail data into actionable business intelligence.
